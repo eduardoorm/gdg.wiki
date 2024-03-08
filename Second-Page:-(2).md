@@ -1,6 +1,2 @@
-# Hola
-### Bye
-
-`Codio a ejecutar`
-
+Hola Bye `Codio a ejecutar`
 [Hola](facebook.com)
